@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Location</title>
+</head>
+
+<body>
+    <form action="/" method="post">
+        <input type="text" id="location" name="location" required>
+        <button type="submit"> Get Location</button>
+    </form>
+
+    {% if data %}
+    <h2>Your Location</h2>
+    <p>latitude :{{data.latitude}}</p>
+    <p>longitude :{{data.longitude}}</p>
+
+    {% endif %}
+</body>
+
+</html>
